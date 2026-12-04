@@ -45,7 +45,7 @@ export function buildPluginInfo(): InfoContract & { creator?: { name: string; de
   return {
     name: PLUGIN_NAME,
     uuid: PLUGIN_ID,
-    iconUrl: "",
+    iconUrl: "https://raw.githubusercontent.com/yayoinoyume/Breeze-plugin-webdav/main/assets/icon.png",
     describe: "通过 WebDAV 读取 NAS / 网盘上的漫画：目录浏览、按页取图、CBZ 按需取页（不支持 Range 时回退整包）。",
     version: PLUGIN_VERSION,
     home: "https://github.com/yayoinoyume/Breeze-plugin-webdav",
